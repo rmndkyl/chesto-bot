@@ -1,4 +1,25 @@
-# Chesto.AI Bot (Chesto Bot)
+# Chesto Bot
+
+**Versi:** 1.0.0 · **Harga:** Rp 120.000 (~$8) · **Kontak pembelian:** [@rmndkyl](https://t.me/rmndkyl)
+
+Chesto social tasks require a mature X/Twitter account: - Account age: 240+ days - Followers: 50+ - Following: 30+ - Tweets: 300+ - Blue badge: NOT required
+
+## Kebutuhan
+
+| Item | Detail |
+|---|---|
+| Runtime | Node.js 18+ |
+| Wallet | EVM / sesuai chain proyek (kamu sendiri) |
+| Proxy | opsional (1 proxy per akun) |
+| Captcha | tidak perlu |
+| Akses | akun proyek yang kamu kelola sendiri |
+
+## Pembayaran
+
+E-Wallet: DANA / GoPay / ShopeePay · Bank: BCA / Seabank · Crypto: contact for wallet address.
+Pembeli menghubungi [@rmndkyl](https://t.me/rmndkyl), kirim bukti transfer, lalu terima license key.
+
+---
 
 > Automated KARMA + USDC farming bot for Chesto.AI — Human Action API platform
 
@@ -72,7 +93,6 @@ cp accounts.json.example accounts.json
 # Edit accounts.json with your accounts
 
 # 4. (Optional) Add proxies
-# Add proxies to proxy.txt (one per line)
 
 # 5. Run
 node index.js
@@ -137,7 +157,6 @@ chesto-bot/
 ├── accounts.json       # Account credentials (.gitignored)
 ├── tokens.json         # JWT tokens (.gitignored)
 ├── license-check.js    # License verification
-├── .lyid-owner         # Owner bypass
 ├── .gitignore
 ├── package.json
 └── README.md
@@ -160,7 +179,7 @@ chesto-bot/
 | **Telegram** | [@rmndkyl](https://t.me/rmndkyl) |
 | **Channel** | [@layerairdrop](https://t.me/layerairdrop) |
 | **Discussion** | [@layerairdropdiskusi](https://t.me/layerairdropdiskusi) |
-| **Discord** | [discord.gg/layerairdrop](https://discord.gg/layerairdrop) |
+| **Discord** | [discord.gg/ZK2NVkfSNn](https://discord.gg/ZK2NVkfSNn) |
 | **GitHub** | [github.com/layerairdrop](https://github.com/layerairdrop) |
 
 ---
